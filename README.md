@@ -14,10 +14,10 @@ java -cp out PetriTests
 
 ## 3. Screenshots
 ### Main Output
-![Main Output](docs/screenshots/main_output.png)
+![Main Output](docs/screenshots/main_output.jpeg)
 
 ### PetriTests Output
-![PetriTests Output](docs/screenshots/tests_output.png)
+![PetriTests Output](docs/screenshots/tests_output.jpeg)
 
 ## 4. Reflection Questions
 - **Why is there no setter for `species`, `energy`, and `generation`?**
